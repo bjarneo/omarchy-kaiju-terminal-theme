@@ -1,0 +1,4 @@
+# One dot of a letter is one row, and the display makes it larger without blur.
+rows = 720
+fps = 24
+smooth = false
