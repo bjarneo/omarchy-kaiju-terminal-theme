@@ -35,8 +35,8 @@ Each WebP image measures 6144 × 3456 pixels. Each H.264 intro runs for 5.25 sec
 
 [`theme.toml`](theme.toml) sets these parts of the desktop:
 
-- Windows are square blocks with one thin red line. The active window has two horns.
-- The pointer is the corner of a prompt with a red cursor. The wait pointer is the monster, and it blinks.
+- Windows are square blocks with one hard line and no glow. The line of the active window is red, and the frame adds two horns.
+- A change of workspace is immediate, without an animation.
 - The lock screen shows the wallpaper without blur, with the time in block letters.
 - The screensaver writes the monster with falling letters. The monster moves to a different place every 40 seconds.
 - The start screen and the shutdown screen show the monster.
