@@ -20,6 +20,10 @@ To select the next wallpaper, run `omarchy theme bg next`.
 
 To enable the intros, run `omarchy theme bg intro enable`. Hyprland animations must also be on.
 
+## Preview
+
+[![Kaiju Terminal with Neovim and Cliamp on the wallpaper Monster](preview.png)](preview.png)
+
 ## Wallpapers
 
 | Wallpaper | Scene | Intro |
